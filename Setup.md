@@ -32,6 +32,7 @@ To run the server execute:
 ```Shell
 ./miioMapServer
 ```
+All parameters are optional. You can simply start the server without specifying any!
 ## Advanced
 If you want to install the server as a service do the following:
 
