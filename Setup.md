@@ -30,7 +30,7 @@ rm miioMapServer-x.x.x.tar.gz
 Now you can check if the file has been installed correctly:
 
 ```Shell
-./miioMapServer -?
+./miioMapServer -v
 ```
 
 To run the server execute:
